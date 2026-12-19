@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CS 47100 | Spring 2027 | Purdue University</title>
+  <link rel="stylesheet" href="course.css">
+</head>
+<body id="home">
+<a class="skip" href="#main">Skip to course information</a>
+<header>
+  <nav class="container" aria-label="Course navigation">
+    <a class="brand" href="https://www.purdue.edu/"><img src="PU-H.svg" width="200" height="36" alt="Purdue University"></a>
+    <a href="#home">Home</a>
+    <a href="#lecture">Schedule</a>
+    <a href="#policies">Policies</a>
+  </nav>
+</header>
+<main class="container" id="main">
+  <h1>CS47100: Introduction to Artificial Intelligence <span>(Spring 2027)</span></h1>
+
+  <section id="information">
+    <h2>Course Information</h2>
+    <p>
+      Artificial intelligence (AI) is about building intelligent machines that can perceive and act rationally to achieve
+      their goals.
+      To prepare students for this endeavor, we cover the following topics in this course:
+      Search, constraint satisfaction, logic, reasoning under uncertainty,
+      machine learning, and planning. There will be four assignments in the form of both written and programming problems.
+    </p>
+    <p>The course materials, e.g., slides, schedule, projects, are adapted from <a href="https://inst.eecs.berkeley.edu/~cs188/">Berkeley's CS188 course</a>.
+    </p>
+    <h3>Pre-requisites:</h3>
+    <ul>
+      <li>CS251 Data Structures (grade of C or better)</li>
+    </ul>
+    <h3>Textbook:</h3>
+    <ul>
+      <li>[AIMA] S. Russell and P. Norvig (2020). <a href="https://aima.cs.berkeley.edu/">Artificial Intelligence: A Modern Approach</a>. Pearson, 4th Edition. (ISBN:9780134610993)</li>
+    </ul>
+  </section>
+
+  <hr>
+  <div class="logistics">
+    <section id="instructors">
+      <h2>Instructors</h2>
+      <div class="faculty">
+        <div>
+          <img src="jason.jpg" width="140" height="140" alt="">
+          <h3><a href="https://www.cs.purdue.edu/people/faculty/jasonwu.html">Jason Wu</a></h3>
+          <a href="mailto:jasonwu@purdue.edu">jasonwu@purdue.edu</a>
+        </div>
+        <div>
+          <img src="ming.jpg" width="140" height="140" alt="">
+          <h3><a href="https://www.cs.purdue.edu/people/faculty/mingyin.html">Ming Yin</a></h3>
+          <a href="mailto:mingyin@purdue.edu">mingyin@purdue.edu</a>
+        </div>
+      </div>
+    </section>
+    <div>
+      <section id="location">
+        <h2>Time &amp; Location</h2>
+        <ul>
+          <li>West Lafayette, Tuesdays and Thursdays (tentative)</li>
+          <li><a href="https://timetable.mypurdue.purdue.edu/Timetabling/gwt.jsp?page=classes">Section times and rooms in UniTime</a></li>
+        </ul>
+      </section>
+      <section id="resources">
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="https://purdue.brightspace.com/">BrightSpace</a></li>
+          <li><a href="https://inst.eecs.berkeley.edu/~cs188/textbook/">CS 188 online textbook</a></li>
+          <li>Tutorial for learning Latex with Overleaf: <a href="https://www.overleaf.com/learn/latex/Tutorials">[Link]</a> </li>
+          <li><a href="https://www.purdue.edu/registrar/calendars/academic/">Purdue academic calendar</a></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+  <hr>
+  <section id="lecture">
+    <h2>Course Schedule</h2>
+    <p><i>The following schedule is tentative and subject to change.</i></p>
+    <table aria-label="Spring 2027 lectures and readings">
+      <thead>
+        <tr><th scope="col">Date</th><th scope="col"><span>Event</span><abbr aria-label="Lecture number">No.</abbr></th><th scope="col">Description</th><th scope="col"><span>Readings</span><abbr>AIMA</abbr></th></tr>
+      </thead>
+      <tbody>
+        <tr id="l01"><td><time datetime="2027-01-12">Jan 12</time></td><td><span>Lecture </span>1</td><td>Introduction to AI</td><td><span>AIMA </span>Ch. 1</td></tr>
+        <tr id="l02"><td><time datetime="2027-01-14">Jan 14</time></td><td><span>Lecture </span>2</td><td>AI representation</td><td><span>AIMA </span>Ch. 2</td></tr>
+        <tr id="l03"><td><time datetime="2027-01-19">Jan 19</time></td><td><span>Lecture </span>3</td><td>Search – problem formulation</td><td><span>AIMA </span>3.1–3.3</td></tr>
+        <tr id="l04"><td><time datetime="2027-01-21">Jan 21</time></td><td><span>Lecture </span>4</td><td>Search – uninformed search</td><td><span>AIMA </span>3.4</td></tr>
+        <tr id="l05"><td><time datetime="2027-01-26">Jan 26</time></td><td><span>Lecture </span>5</td><td>Search – informed search and A*</td><td><span>AIMA </span>3.5–3.6</td></tr>
+        <tr id="l06"><td><time datetime="2027-01-28">Jan 28</time></td><td><span>Lecture </span>6</td><td>Local search</td><td><span>AIMA </span>4.1</td></tr>
+        <tr id="l07"><td><time datetime="2027-02-02">Feb 2</time></td><td><span>Lecture </span>7</td><td>Adversarial search – minimax</td><td><span>AIMA </span>5.1–5.2</td></tr>
+        <tr id="l08"><td><time datetime="2027-02-04">Feb 4</time></td><td><span>Lecture </span>8</td><td>Adversarial search – alpha-beta pruning</td><td><span>AIMA </span>5.3</td></tr>
+        <tr id="l09"><td><time datetime="2027-02-09">Feb 9</time></td><td><span>Lecture </span>9</td><td>CSPs – formulation and inference</td><td><span>AIMA </span>6.1–6.2</td></tr>
+        <tr id="l10"><td><time datetime="2027-02-11">Feb 11</time></td><td><span>Lecture </span>10</td><td>CSPs – backtracking search</td><td><span>AIMA </span>6.3–6.5</td></tr>
+        <tr id="l11"><td><time datetime="2027-02-16">Feb 16</time></td><td><span>Lecture </span>11</td><td>Logic – propositional logic</td><td><span>AIMA </span>7.2–7.4</td></tr>
+        <tr id="l12"><td><time datetime="2027-02-18">Feb 18</time></td><td><span>Lecture </span>12</td><td>Logic – theorem proving</td><td><span>AIMA </span>7.5–7.6</td></tr>
+        <tr id="l13"><td><time datetime="2027-02-23">Feb 23</time></td><td><span>Lecture </span>13</td><td>First-order logic – quantifiers and proof search</td><td><span>AIMA </span>8.2–8.3, 9.2, 9.4 (suggested)</td></tr>
+        <tr id="l14"><td><time datetime="2027-02-25">Feb 25</time></td><td><span>Lecture </span>14</td><td>Midterm review</td><td></td></tr>
+        <tr id="l15"><td><time datetime="2027-03-02">Mar 2</time></td><td><span>Lecture </span>15</td><td>Probability and uncertainty</td><td><span>AIMA </span>12.2–12.6</td></tr>
+        <tr id="l16"><td><time datetime="2027-03-04">Mar 4</time></td><td><span>Lecture </span>16</td><td>Bayesian networks – representation and semantics</td><td><span>AIMA </span>13.1–13.2</td></tr>
+        <tr id="l17"><td><time datetime="2027-03-09">Mar 9</time></td><td><span>Lecture </span>17</td><td>Bayesian networks – independence</td><td></td></tr>
+        <tr id="l18"><td><time datetime="2027-03-11">Mar 11</time></td><td><span>Lecture </span>18</td><td>Bayesian networks – inference</td><td><span>AIMA </span>13.3–13.4</td></tr>
+        <tr class="break"><td>Mar 15–20</td><td colspan="3">Spring break</td></tr>
+        <tr id="l19"><td><time datetime="2027-03-23">Mar 23</time></td><td><span>Lecture </span>19</td><td>MDPs – problem formulation</td><td><span>AIMA </span>17.1</td></tr>
+        <tr id="l20"><td><time datetime="2027-03-25">Mar 25</time></td><td><span>Lecture </span>20</td><td>MDPs – value iteration</td><td><span>AIMA </span>17.2.1</td></tr>
+        <tr id="l21"><td><time datetime="2027-03-30">Mar 30</time></td><td><span>Lecture </span>21</td><td>MDPs – policy iteration</td><td><span>AIMA </span>17.2.2</td></tr>
+        <tr id="l22"><td><time datetime="2027-04-01">Apr 1</time></td><td><span>Lecture </span>22</td><td>Reinforcement learning – problem formulation</td><td><span>AIMA </span>22.1–22.2</td></tr>
+        <tr id="l23"><td><time datetime="2027-04-06">Apr 6</time></td><td><span>Lecture </span>23</td><td>Reinforcement learning – Q-learning</td><td><span>AIMA </span>22.3</td></tr>
+        <tr id="l24"><td><time datetime="2027-04-08">Apr 8</time></td><td><span>Lecture </span>24</td><td>Supervised learning – overview</td><td><span>AIMA </span>19.1–19.2</td></tr>
+        <tr id="l25"><td><time datetime="2027-04-13">Apr 13</time></td><td><span>Lecture </span>25</td><td>Supervised learning – model selection and evaluation</td><td><span>AIMA </span>19.4</td></tr>
+        <tr id="l26"><td><time datetime="2027-04-15">Apr 15</time></td><td><span>Lecture </span>26</td><td>Supervised learning – linear models</td><td><span>AIMA </span>19.6</td></tr>
+        <tr id="l27"><td><time datetime="2027-04-20">Apr 20</time></td><td><span>Lecture </span>27</td><td>Supervised learning – deep learning</td><td></td></tr>
+        <tr id="l28"><td><time datetime="2027-04-22">Apr 22</time></td><td><span>Lecture </span>28</td><td>Supervised learning – optimization</td><td><span>AIMA </span>21.1</td></tr>
+        <tr id="l29"><td><time datetime="2027-04-27">Apr 27</time></td><td><span>Lecture </span>29</td><td>In-class Q&amp;A</td><td></td></tr>
+        <tr id="l30"><td><time datetime="2027-04-29">Apr 29</time></td><td><span>Lecture </span>30</td><td>Final review</td><td></td></tr>
+        <tr class="break"><td>May 3–8</td><td colspan="3">Final exam week</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="policies">
+    <h2>Policies</h2>
+    <ul>
+      <li><a href="https://www.cs.purdue.edu/resources/academic_integrity.html">Academic Integrity</a></li>
+      <li><a href="https://www.purdue.edu/drc/">Disability Resource Center</a></li>
+    </ul>
+    <h3>University Policies</h3>
+    <p>Please refer to additional university policies in <a href="https://purdue.brightspace.com/">BrightSpace</a>.</p>
+  </section>
+  <hr>
+  <footer>
+    Course information from <a href="https://raymond-yeh.com/cs471_fa26/">CS47100, Fall 2026</a> (Raymond A. Yeh and Brian Bullins).
+    <br>Previous offerings &nbsp; <a href="https://raymond-yeh.com/cs471_sp26/">Spring 2026</a> &nbsp; <a href="https://mingyin.org/CS471/Fall2025/index.html">Fall 2025</a>
+  </footer>
+</main>
+</body>
+</html>
